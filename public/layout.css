@@ -1,0 +1,220 @@
+body {
+    min-height: 100dvh;
+    background-color: #fff2f1;
+
+    padding: 103px 75px 0 60px;
+}
+
+.page {
+    display: flex;
+}
+
+.page--index {
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+}
+
+.page--detail {
+    display: flex;
+    gap: 60px;
+}
+
+.aside {
+    width: 300px;
+    min-height: 613px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.rooms {
+    width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+}
+
+.alert {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    border: 1px solid transparent;
+}
+
+.alert--success {
+    background-color: #d4edda;
+    color: #155724;
+    border-color: #c3e6cb;
+}
+
+.alert--error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.detail-aside {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detail-image {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.slots {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.slot {
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #f3f3f3;
+    font-size: 14px;
+}
+
+.slots-empty {
+    color: #888;
+    font-size: 14px;
+}
+
+.detail-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.room-title {
+    font-size: 28px;
+    margin: 0;
+}
+
+.room-capacity {
+    font-size: 16px;
+    color: #444;
+}
+
+.room-features {
+    font-size: 14px;
+    color: #666;
+}
+
+.detail-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.filters {
+    background-color: #e9d9d9;
+    padding: 20px 32px;
+    border-radius: 30px;
+}
+
+.filters-title {
+    font-size: 21px;
+    color: #4e7776;
+}
+
+.filters-checkbox {
+    /* background-color: #fff;
+    border: 1px solid #4e7776; */
+    /* TODO: определить, почему pico.css ломается, если задавать стили чекбоксу самому */
+}
+
+.rooms-label {
+    font-size: 16px;
+    color: #000;
+}
+
+.filters-capacity {
+    background-color: #fefefe;
+    border: none;
+    border-radius: 16px;
+    font-size: 20px;
+    color: #666;
+}
+
+.buttons {
+    display: flex;
+    gap: 25px;
+}
+
+.buttons button {
+    font-size: 16px;
+}
+
+.button-reset {
+    background-color: transparent;
+    color: #000;
+    border: none;
+    padding: 2px 3px;
+}
+
+.button-submit {
+    padding: 2px 3px;
+}
+
+.rooms-counter {
+    font-size: 16px;
+    color: #000;
+    font-weight: 500;
+}
+
+.room_card {
+    background-color: #d9d9d9;
+    display: inline-block;
+    border-radius: 25px;
+}
+
+.room_card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.card-title {
+    color: #4e7776;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.room_card p {
+    margin: 10px 0 5px 0;
+    color: #4e7776;
+}
+
+.icons {
+    height: 50px;
+}
+
+.button {
+    text-align: center;
+}
+
+.more-info {
+    background-color: #007a50;
+    color: #fff;
+    padding: 10px 50px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+
+.more-info:hover {
+    background-color: #00895a;
+}
